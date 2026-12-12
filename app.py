@@ -142,7 +142,7 @@ with tab_response:
 
     with map_col:
         st.subheader("Interactive Multi-Sensor Priority Map")
-        m = folium.Map(location=[10.840, 78.695], zoom_start=13, tiles="CartoDB positron")
+        m = folium.Map(location=[10.840, 78.695], zoom_start=13, tiles="OpenStreetMap")
 
         # Plot Priority Zone Circles
         if not zone_scores_df.empty:
